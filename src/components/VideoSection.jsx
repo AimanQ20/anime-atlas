@@ -7,7 +7,8 @@ export default function VideoSection() {
           <iframe
             width="100%"
             height="100%"
-            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            
+            src="https://www.youtube.com/embed/DuH3VpwRWDM"
             title="Anime Atlas Featured Video"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
