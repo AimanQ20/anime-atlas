@@ -1,0 +1,77 @@
+{
+  "title": "REAL-LIFE JAPANESE PLACES IN ANIME",
+  "backgroundImages": [
+    "/pics/b1.jpg",
+    "/pics/b2.jpeg",
+    "/pics/b3.jpg",
+    "/pics/b4.jpg",
+    "/pics/b5.jpg",
+    "/pics/b6.jpg",
+    "/pics/nav.jpg"
+  ],
+  "backgroundColor": "rgb(100, 150, 200)",
+  "cardSectionBg": "rgb(25, 50, 100)",
+  "places": [
+    {
+      "id": 1,
+      "name": "Tokyo Tower",
+      "image": "/images/places-anime.png",
+      "description": "Famous landmark featured in many anime series"
+    },
+    {
+      "id": 2,
+      "name": "Shibuya Crossing",
+      "image": "/images/places-anime.png",
+      "description": "World's busiest pedestrian crossing, iconic in anime"
+    },
+    {
+      "id": 3,
+      "name": "Fushimi Inari Shrine",
+      "image": "/images/places-anime.png",
+      "description": "Kyoto's famous shrine with thousands of torii gates"
+    },
+    {
+      "id": 4,
+      "name": "Mount Fuji",
+      "image": "/images/places-anime.png",
+      "description": "Japan's highest mountain, often in background scenes"
+    },
+    {
+      "id": 5,
+      "name": "Akihabara",
+      "image": "/images/places-anime.png",
+      "description": "Electric town, mecca for anime and manga fans"
+    },
+    {
+      "id": 6,
+      "name": "Ginza District",
+      "image": "/images/places-anime.png",
+      "description": "Upscale shopping district in Tokyo"
+    },
+    {
+      "id": 7,
+      "name": "Kiyomizu-dera",
+      "image": "/images/places-anime.png",
+      "description": "Historic wooden temple in Kyoto"
+    },
+    {
+      "id": 8,
+      "name": "Osaka Castle",
+      "image": "/images/places-anime.png",
+      "description": "Iconic castle featured in historical anime"
+    },
+    {
+      "id": 9,
+      "name": "Nara Park",
+      "image": "/images/places-anime.png",
+      "description": "Park with friendly deer, often in slice-of-life anime"
+    },
+    {
+      "id": 10,
+      "name": "Hakone",
+      "image": "/images/places-anime.png",
+      "description": "Hot spring resort area with beautiful views"
+    }
+  ]
+}
+

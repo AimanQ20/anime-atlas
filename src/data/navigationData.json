@@ -1,0 +1,31 @@
+{
+  "logo": "/images/logohorizontal.png",
+  "links": [
+    {
+      "id": 1,
+      "text": "Home",
+      "path": "/"
+    },
+    {
+      "id": 2,
+      "text": "Places",
+      "path": "/places"
+    },
+    {
+      "id": 3,
+      "text": "Anime Genres",
+      "path": "/genres"
+    },
+    {
+      "id": 4,
+      "text": "Food",
+      "path": "/food"
+    },
+    {
+      "id": 5,
+      "text": "Culture",
+      "path": "/culture"
+    }
+  ]
+}
+
