@@ -1,13 +1,13 @@
 {
   "title": "FAMOUS JAPANESE FOODS IN ANIME",
   "backgroundImages": [
-    "/pics/b1.jpg",
-    "/pics/b2.jpeg",
-    "/pics/b3.jpg",
-    "/pics/b4.jpg",
-    "/pics/b5.jpg",
-    "/pics/b6.jpg",
-    "/pics/nav.jpg"
+    "/images/pics/b1.jpg",
+    "/images/pics/b2.jpeg",
+    "/images/pics/b3.jpg",
+    "/images/pics/b4.jpg",
+    "/images/pics/b5.jpg",
+    "/images/pics/b6.jpg",
+    "/images/pics/nav.jpg"
   ],
   "backgroundColor": "rgb(255, 200, 150)",
   "cardSectionBg": "rgb(139, 69, 19)",
@@ -15,61 +15,61 @@
     {
       "id": 1,
       "name": "Ramen",
-      "image": "/images/food1.jpg",
+      "image": "/images/ramen.jpg",
       "description": "Traditional Japanese noodle soup, often featured in anime like Naruto"
     },
     {
       "id": 2,
       "name": "Takoyaki",
-      "image": "/images/food2.jpg",
+      "image": "/images/takoyaki.jpg",
       "description": "Octopus-filled ball-shaped snack, popular street food in Japan"
     },
     {
       "id": 3,
       "name": "Bento Box",
-      "image": "/images/food3.jpg",
+      "image": "/images/bento.jpg",
       "description": "Japanese lunch box with rice, meat, and vegetables, commonly seen in slice-of-life anime"
     },
     {
       "id": 4,
       "name": "Onigiri",
-      "image": "/images/food.png",
+      "image": "/images/onigiri.jpg",
       "description": "Rice balls wrapped in seaweed, a staple in many anime series"
     },
     {
       "id": 5,
       "name": "Sushi",
-      "image": "/images/food1.jpg",
+      "image": "/images/sushi.jpg",
       "description": "Vinegared rice with seafood, a classic Japanese dish"
     },
     {
       "id": 6,
       "name": "Mochi",
-      "image": "/images/food2.jpg",
+      "image": "/images/mochi.jpg",
       "description": "Sweet rice cake, often enjoyed during festivals"
     },
     {
       "id": 7,
       "name": "Okonomiyaki",
-      "image": "/images/food3.jpg",
+      "image": "/images/oko.jpg",
       "description": "Japanese savory pancake, popular in Osaka"
     },
     {
       "id": 8,
       "name": "Tempura",
-      "image": "/images/food.png",
+      "image": "/images/tempura.jpg",
       "description": "Battered and deep-fried seafood or vegetables"
     },
     {
       "id": 9,
       "name": "Yakitori",
-      "image": "/images/food1.jpg",
+      "image": "/images/yaki.jpg",
       "description": "Grilled chicken skewers, perfect for anime food scenes"
     },
     {
       "id": 10,
       "name": "Matcha",
-      "image": "/images/food2.jpg",
+      "image": "/images/matcha.jpg",
       "description": "Green tea powder, often featured in traditional tea ceremonies"
     }
   ]

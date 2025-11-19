@@ -2,13 +2,13 @@
   "fantasy": {
     "title": "BEST ACTION FANTASY ANIME",
     "backgroundImages": [
-      "/pics/b1.jpg",
-      "/pics/b2.jpeg",
-      "/pics/b3.jpg",
-      "/pics/b4.jpg",
-      "/pics/b5.jpg",
-      "/pics/b6.jpg",
-      "/pics/nav.jpg"
+      "/images/pics/b1.jpg",
+      "/images/pics/b2.jpeg",
+      "/images/pics/b3.jpg",
+      "/images/pics/b4.jpg",
+      "/images/pics/b5.jpg",
+      "/images/pics/b6.jpg",
+      "/images/pics/nav.jpg"
     ],
     "backgroundColor": "rgb(123, 127, 237)",
     "cardSectionBg": "rgb(25, 17, 34)"
@@ -16,13 +16,13 @@
   "sliceOfLife": {
     "title": "BEST SLICE OF LIFE ANIME",
     "backgroundImages": [
-      "/pics/s1.png",
-      "/pics/s2.png",
-      "/pics/s3.jpg",
-      "/pics/s4.jpg",
-      "/pics/s5.jpg",
-      "/pics/s6.jpg",
-      "/pics/s7.png"
+      "/images/pics/s1.png",
+      "/images/pics/s2.png",
+      "/images/pics/s3.jpg",
+      "/images/pics/s4.jpg",
+      "/images/pics/s5.jpg",
+      "/images/pics/s6.jpg",
+      "/images/pics/s7.png"
     ],
     "backgroundColor": "rgb(239, 119, 175)",
     "midPartBg": "rgb(248, 123, 209)",
@@ -37,7 +37,8 @@
       "/images/b3.jpeg",
       "/images/b4.jpeg",
       "/images/b5.jpeg",
-      "/images/b6.jpeg"
+      "/images/b6.jpeg",
+      "/images/b1.jpeg"
     ]
   }
 }

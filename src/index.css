@@ -92,3 +92,11 @@ body {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Card responsive styles */
+@media (max-width: 768px) {
+  .card-responsive {
+    width: 100% !important;
+    max-width: 300px !important;
+  }
+}

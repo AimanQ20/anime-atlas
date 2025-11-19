@@ -9,6 +9,7 @@ import Genres from './pages/Genres'
 import Food from './pages/Food'
 import Places from './pages/Places'
 import Culture from './pages/Culture'
+import Favorites from './pages/Favorites'
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
       <Route path="/culture" element={<Culture />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact />} />
+      <Route path="/favorites" element={<Favorites />} />
     </Routes>
   )
 }

@@ -1,13 +1,13 @@
 {
   "title": "ANIME GENRES",
   "backgroundImages": [
-    "/pics/b1.jpg",
-    "/pics/b2.jpeg",
-    "/pics/b3.jpg",
-    "/pics/b4.jpg",
-    "/pics/b5.jpg",
-    "/pics/b6.jpg",
-    "/pics/nav.jpg"
+    "/images/pics/b1.jpg",
+    "/images/pics/b2.jpeg",
+    "/images/pics/b3.jpg",
+    "/images/pics/b4.jpg",
+    "/images/pics/b5.jpg",
+    "/images/pics/b6.jpg",
+    "/images/pics/nav.jpg"
   ],
   "backgroundColor": "rgb(150, 100, 200)",
   "cardSectionBg": "rgb(50, 25, 100)",
@@ -15,14 +15,14 @@
     {
       "id": 1,
       "name": "Fantasy",
-      "image": "/pics/jjk.jpg",
+      "image": "/images/pics/jjk.jpg",
       "description": "Action fantasy anime with magic and adventure",
       "path": "/fantasy"
     },
     {
       "id": 2,
       "name": "Slice of Life",
-      "image": "/pics/horimiya.jpg",
+      "image": "/images/pics/horimiya.jpg",
       "description": "Everyday life stories and heartwarming moments",
       "path": "/slice-of-life"
     },

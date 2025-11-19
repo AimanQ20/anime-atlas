@@ -21,15 +21,7 @@ export default function Footer() {
           </span>
         ))}
       </p>
-      <p>
-        Follow us on:{' '}
-        <a 
-          href={footerData.social.instagram} 
-          className="text-red-500 no-underline mx-[5px] hover:text-white hover:drop-shadow-[0_0_5px_red]"
-        >
-          Instagram
-        </a>
-      </p>
+      
     </footer>
   )
 }

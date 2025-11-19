@@ -1,5 +1,6 @@
 {
-  "logo": "/images/logohorizontal.png",
+  "logo": "/images/gojo.jpg",
+  "logoText": "Anime Atlas",
   "links": [
     {
       "id": 1,
@@ -25,6 +26,11 @@
       "id": 5,
       "text": "Culture",
       "path": "/culture"
+    },
+    {
+      "id": 6,
+      "text": "Favorites",
+      "path": "/favorites"
     }
   ]
 }

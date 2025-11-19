@@ -1,13 +1,13 @@
 {
   "title": "JAPANESE CULTURE IN ANIME",
   "backgroundImages": [
-    "/pics/b1.jpg",
-    "/pics/b2.jpeg",
-    "/pics/b3.jpg",
-    "/pics/b4.jpg",
-    "/pics/b5.jpg",
-    "/pics/b6.jpg",
-    "/pics/nav.jpg"
+    "/images/pics/b1.jpg",
+    "/images/pics/b2.jpeg",
+    "/images/pics/b3.jpg",
+    "/images/pics/b4.jpg",
+    "/images/pics/b5.jpg",
+    "/images/pics/b6.jpg",
+    "/images/pics/nav.jpg"
   ],
   "backgroundColor": "rgb(200, 100, 150)",
   "cardSectionBg": "rgb(100, 25, 75)",
@@ -15,61 +15,61 @@
     {
       "id": 1,
       "name": "Tea Ceremony",
-      "image": "/images/culture1.png",
+      "image": "/images/tea.jpg",
       "description": "Traditional Japanese tea ceremony, often depicted in historical anime"
     },
     {
       "id": 2,
       "name": "Cherry Blossom Festival",
-      "image": "/images/culture1.png",
+      "image": "/images/cherry.jpg",
       "description": "Hanami season, beautiful cherry blossoms in spring"
     },
     {
       "id": 3,
       "name": "Kimono",
-      "image": "/images/kimono.png",
+      "image": "/images/kimono.jpg",
       "description": "Traditional Japanese garment, worn in many anime"
     },
     {
       "id": 4,
       "name": "Koi Fish",
-      "image": "/images/koifish.png",
+      "image": "/images/koi.jpg",
       "description": "Symbol of perseverance, often in garden scenes"
     },
     {
       "id": 5,
       "name": "Traditional Houses",
-      "image": "/images/house.png",
+      "image": "/images/house.jpg",
       "description": "Japanese architecture with tatami mats and sliding doors"
     },
     {
       "id": 6,
       "name": "Festivals (Matsuri)",
-      "image": "/images/culture1.png",
+      "image": "/images/festival.jpg",
       "description": "Summer festivals with fireworks and food stalls"
     },
     {
       "id": 7,
       "name": "Calligraphy",
-      "image": "/images/culture1.png",
+      "image": "/images/cali.jpg",
       "description": "Art of beautiful writing, shown in school anime"
     },
     {
       "id": 8,
       "name": "Martial Arts",
-      "image": "/images/culture1.png",
+      "image": "/images/martial.jpg",
       "description": "Karate, Judo, and other martial arts traditions"
     },
     {
       "id": 9,
       "name": "Zen Gardens",
-      "image": "/images/koifish2.png",
+      "image": "/images/zen.jpg",
       "description": "Meditative rock and sand gardens"
     },
     {
       "id": 10,
       "name": "Traditional Music",
-      "image": "/images/culture1.png",
+      "image": "/images/music.jpg",
       "description": "Shamisen, koto, and other traditional instruments"
     }
   ]

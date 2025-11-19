@@ -1,0 +1,42 @@
+<svg width="260" height="86" viewBox="0 0 260 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="animeAtlasLogoTitle animeAtlasLogoDesc">
+  <title id="animeAtlasLogoTitle">Anime Atlas logo</title>
+  <desc id="animeAtlasLogoDesc">Cute anime-inspired emblem with smiling face and naming text</desc>
+  <defs>
+    <linearGradient id="logoBackground" x1="0" y1="0" x2="260" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF8BD5"/>
+      <stop offset="0.5" stop-color="#FFB0F2"/>
+      <stop offset="1" stop-color="#FFD2A8"/>
+    </linearGradient>
+    <linearGradient id="logoHair" x1="115" y1="20" x2="145" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6FB7"/>
+      <stop offset="1" stop-color="#FF8EE3"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-16%" width="120%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#FF67C4" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="260" height="86" rx="24" fill="url(#logoBackground)" filter="url(#shadow)"/>
+  <g transform="translate(32 16)">
+    <circle cx="84" cy="27" r="27" fill="#FFF7FB" stroke="#FF7FCC" stroke-width="3"/>
+    <path d="M62 24C68 16 76 12 84 12C92 12 100 16 106 24" stroke="url(#logoHair)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="72" cy="30" r="5.5" fill="#40325F"/>
+    <circle cx="96" cy="30" r="5.5" fill="#40325F"/>
+    <path d="M72 43C76 45 92 45 96 43" stroke="#FF7FCC" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="62" cy="37" r="3.5" fill="#FFB6E1" opacity="0.85"/>
+    <circle cx="106" cy="37" r="3.5" fill="#FFB6E1" opacity="0.85"/>
+    <circle cx="66" cy="28" r="1.5" fill="#FFFFFF" opacity="0.75"/>
+    <circle cx="102" cy="28" r="1.5" fill="#FFFFFF" opacity="0.75"/>
+    <path d="M70 18C70 15 74 12 78 12" stroke="#FF9AD8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M100 18C100 15 96 12 92 12" stroke="#FF9AD8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M58 16L54 20" stroke="#FFE2F5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M110 16L114 20" stroke="#FFE2F5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M58 50L62 46" stroke="#FFE2F5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M110 50L114 46" stroke="#FFE2F5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(150 27)">
+    <text y="22" font-family="'Poppins','Comic Sans MS','Segoe UI',sans-serif" font-weight="700" font-size="26" fill="#2A123C" letter-spacing="0.04em">Anime</text>
+    <text y="50" font-family="'Poppins','Comic Sans MS','Segoe UI',sans-serif" font-weight="600" font-size="22" fill="#2A123C" letter-spacing="0.2em">ATLAS</text>
+    <circle cx="92" cy="8" r="4" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>
+

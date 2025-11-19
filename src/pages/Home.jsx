@@ -6,6 +6,7 @@ import homepageData from '../data/homepageData.json'
 import AIChatBox from '../components/AIChatBox'
 import VideoSection from '../components/VideoSection'
 import AnimeAPI from '../components/AnimeAPI'
+import FeedbackForm from '../components/FeedbackForm'
 
 export default function Home() {
   const [cards] = useState(homepageData.cards)
@@ -52,6 +53,12 @@ export default function Home() {
 
       {/* AI Chat Box */}
       <AIChatBox />
+
+      {/* Feedback Form Section */}
+      <div className="container mx-auto px-4 py-8">
+        <h2 className="text-3xl font-bold text-white text-center mb-8">Send Us Your Feedback</h2>
+        <FeedbackForm />
+      </div>
 
       <Footer />
     </div>
