@@ -1,13 +1,13 @@
 {
   "title": "ANIME GENRES",
   "backgroundImages": [
-    "/pics/b1.jpg",
-    "/pics/b2.jpeg",
-    "/pics/b3.jpg",
-    "/pics/b4.jpg",
-    "/pics/b5.jpg",
-    "/pics/b6.jpg",
-    "/pics/nav.jpg"
+    "/images/b1.jpg",
+    "/images/b2.jpeg",
+    "/images/b3.jpg",
+    "/images/b4.jpg",
+    "/images/b5.jpg",
+    "/images/b6.jpg",
+    "/images/nav.jpg"
   ],
   "backgroundColor": "rgb(150, 100, 200)",
   "cardSectionBg": "rgb(50, 25, 100)",
@@ -15,14 +15,14 @@
     {
       "id": 1,
       "name": "Fantasy",
-      "image": "/pics/jjk.jpg",
+      "image": "/images/jjk.jpg",
       "description": "Action fantasy anime with magic and adventure",
       "path": "/fantasy"
     },
     {
       "id": 2,
       "name": "Slice of Life",
-      "image": "/pics/horimiya.jpg",
+      "image": "/images/horimiya.jpg",
       "description": "Everyday life stories and heartwarming moments",
       "path": "/slice-of-life"
     },
@@ -32,6 +32,13 @@
       "image": "/images/deathnote.png",
       "description": "Suspenseful and intense psychological stories",
       "path": "/thriller"
+    },
+    {
+      "id": 4,
+      "name": "Comedy",
+      "image": "/images/spy.jpg",
+      "description": "Hilarious and lighthearted anime full of laughter",
+      "path": "/comedy"
     }
   ]
 }

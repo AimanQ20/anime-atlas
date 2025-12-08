@@ -30,7 +30,7 @@ export default function Genres() {
         className="w-full h-[650px] bg-cover bg-center transition-all duration-1000"
         style={{ backgroundImage: `url(${currentBgImage})` }}
       >
-        <img src="/pics/nav.jpg" alt="" className="hidden" />
+        <img src="/images/nav.jpg" alt="" className="hidden" />
       </div>
 
       {/* Mid part */}

@@ -2,13 +2,13 @@
   "fantasy": {
     "title": "BEST ACTION FANTASY ANIME",
     "backgroundImages": [
-      "/pics/b1.jpg",
-      "/pics/b2.jpeg",
-      "/pics/b3.jpg",
-      "/pics/b4.jpg",
-      "/pics/b5.jpg",
-      "/pics/b6.jpg",
-      "/pics/nav.jpg"
+      "/images/b1.jpg",
+      "/images/b2.jpeg",
+      "/images/b3.jpg",
+      "/images/b4.jpg",
+      "/images/b5.jpg",
+      "/images/b6.jpg",
+      "/images/nav.jpg"
     ],
     "backgroundColor": "rgb(123, 127, 237)",
     "cardSectionBg": "rgb(25, 17, 34)"
@@ -16,13 +16,13 @@
   "sliceOfLife": {
     "title": "BEST SLICE OF LIFE ANIME",
     "backgroundImages": [
-      "/pics/s1.png",
-      "/pics/s2.png",
-      "/pics/s3.jpg",
-      "/pics/s4.jpg",
-      "/pics/s5.jpg",
-      "/pics/s6.jpg",
-      "/pics/s7.png"
+      "/images/s1.png",
+      "/images/s2.png",
+      "/images/s3.jpg",
+      "/images/s4.jpg",
+      "/images/s5.jpg",
+      "/images/s6.jpg",
+      "/images/s7.png"
     ],
     "backgroundColor": "rgb(239, 119, 175)",
     "midPartBg": "rgb(248, 123, 209)",
@@ -37,8 +37,24 @@
       "/images/b3.jpeg",
       "/images/b4.jpeg",
       "/images/b5.jpeg",
-      "/images/b6.jpeg"
+      "/images/b6.jpeg",
+      "/images/b1.jpeg"
     ]
+  },
+  "comedy": {
+    "title": "BEST COMEDY ANIME",
+    "backgroundImages": [
+      "/images/b1.jpg",
+      "/images/b2.jpeg",
+      "/images/b3.jpg",
+      "/images/b4.jpg",
+      "/images/b5.jpg",
+      "/images/b6.jpg",
+      "/images/nav.jpg"
+    ],
+    "backgroundColor": "rgb(255, 200, 100)",
+    "midPartBg": "rgb(255, 180, 50)",
+    "cardSectionBg": "rgb(100, 50, 150)"
   }
 }
 

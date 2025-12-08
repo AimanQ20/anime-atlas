@@ -1,12 +1,23 @@
 import { useState, useRef, useEffect } from 'react'
+import { getAIResponse } from '../services/openaiService'
 
 export default function AIChatBox() {
+  // State for chat visibility
   const [isOpen, setIsOpen] = useState(false)
+  
   const [messages, setMessages] = useState([
     { role: 'assistant', content: 'Hello! I\'m your anime assistant. Ask me anything about anime!' }
   ])
+  
   const [input, setInput] = useState('')
+  
+  // true when waiting for AI response
   const [isLoading, setIsLoading] = useState(false)
+  
+  // sores error messages if API call fails
+  const [error, setError] = useState(null)
+  
+  // Ref for auto-scrolling to bottom of messages
   const messagesEndRef = useRef(null)
 
   const scrollToBottom = () => {
@@ -15,59 +26,37 @@ export default function AIChatBox() {
 
   useEffect(() => {
     scrollToBottom()
-  }, [messages])
-
-  // Simple rule-based responses for anime questions
-  const getAnimeResponse = (userInput) => {
-    const lowerInput = userInput.toLowerCase()
-    
-    if (lowerInput.includes('recommend') || lowerInput.includes('suggest')) {
-      return 'I recommend checking out our genre pages! For action, try Fantasy. For heartwarming stories, try Slice of Life. For suspense, try Thriller!'
-    }
-    if (lowerInput.includes('fantasy') || lowerInput.includes('action')) {
-      return 'Fantasy anime are great! Check out our Fantasy page for series like Jujutsu Kaisen, Attack on Titan, and Naruto.'
-    }
-    if (lowerInput.includes('slice of life') || lowerInput.includes('romance')) {
-      return 'Slice of Life anime are wonderful! Visit our Slice of Life page for series like Horimiya, Your Lie in April, and Komi Can\'t Communicate.'
-    }
-    if (lowerInput.includes('thriller') || lowerInput.includes('suspense')) {
-      return 'Thriller anime are intense! Check our Thriller page for Death Note, Demon Slayer, and Monster.'
-    }
-    if (lowerInput.includes('food') || lowerInput.includes('eating')) {
-      return 'Anime food looks amazing! Visit our Famous Foods page to learn about ramen, takoyaki, bento boxes, and more!'
-    }
-    if (lowerInput.includes('place') || lowerInput.includes('location')) {
-      return 'Many anime feature real Japanese locations! Check our Places page to see Tokyo Tower, Kyoto shrines, and more!'
-    }
-    if (lowerInput.includes('culture') || lowerInput.includes('tradition')) {
-      return 'Japanese culture is rich! Visit our Culture page to learn about tea ceremonies, festivals, kimonos, and more!'
-    }
-    if (lowerInput.includes('hello') || lowerInput.includes('hi') || lowerInput.includes('hey')) {
-      return 'Hello! How can I help you with anime today?'
-    }
-    if (lowerInput.includes('help')) {
-      return 'I can help you find anime recommendations, learn about genres, Japanese food, places, and culture! What would you like to know?'
-    }
-    
-    // Default response
-    return `That's interesting! I'd love to help you with "${userInput}". You can explore our genre pages, food, places, and culture sections to discover more about anime!`
-  }
+  }, [messages, isLoading])
 
   const handleSend = async () => {
+    
     if (!input.trim() || isLoading) return
 
-    const userMessage = { role: 'user', content: input }
+    const userMessage = { role: 'user', content: input.trim() }
+    const userInput = input.trim()
+    
     setMessages(prev => [...prev, userMessage])
-    const userInput = input
+  
     setInput('')
     setIsLoading(true)
+    setError(null)
 
-    // Simulate a small delay for better UX
-    setTimeout(() => {
-      const aiResponse = getAnimeResponse(userInput)
+    try {
+      const conversationHistory = [...messages, userMessage].slice(1) // Exclude initial greeting
+      const aiResponse = await getAIResponse(conversationHistory, userInput)
+
       setMessages(prev => [...prev, { role: 'assistant', content: aiResponse }])
+    } catch (error) {
+      console.error('Error getting AI response:', error)
+      setError(error.message || 'Failed to get response. Please try again.')
+      
+      setMessages(prev => [...prev, {
+        role: 'assistant',
+        content: `Sorry, I encountered an error: ${error.message || 'Please try again later.'}`
+      }])
+    } finally {
       setIsLoading(false)
-    }, 500)
+    }
   }
 
   return (
@@ -116,10 +105,20 @@ export default function AIChatBox() {
                 </div>
               </div>
             ))}
+            {/* Loading indicator*/}
             {isLoading && (
               <div className="flex justify-start">
                 <div className="bg-gray-700 text-white rounded-lg p-3">
                   Thinking...
+                </div>
+              </div>
+            )}
+            
+            {/* Error message display */}
+            {error && !isLoading && (
+              <div className="flex justify-start">
+                <div className="bg-red-600 text-white rounded-lg p-3 text-sm">
+                  ⚠️ {error}
                 </div>
               </div>
             )}

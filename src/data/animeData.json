@@ -3,61 +3,61 @@
     {
       "id": 1,
       "name": "Rising of the Shield Hero",
-      "image": "/pics/shield.jpg",
+      "image": "/images/shield.jpg",
       "alt": "Rising of shield hero"
     },
     {
       "id": 2,
       "name": "Jujutsu Kaisen",
-      "image": "/pics/jjk.jpg",
+      "image": "/images/jjk.jpg",
       "alt": "jjk"
     },
     {
       "id": 3,
       "name": "Sword art online",
-      "image": "/pics/sao.jpg",
+      "image": "/images/sao.jpg",
       "alt": "sword art online"
     },
     {
       "id": 4,
       "name": "Attack on titan",
-      "image": "/pics/aot.jpg",
+      "image": "/images/aot.jpg",
       "alt": "aot"
     },
     {
       "id": 5,
       "name": "The devil may cry",
-      "image": "/pics/devil.jpg",
+      "image": "/images/devil.jpg",
       "alt": "devil may cry"
     },
     {
       "id": 6,
       "name": "Naruto",
-      "image": "/pics/naruto.jpg",
+      "image": "/images/naruto.jpg",
       "alt": "naruto"
     },
     {
       "id": 7,
       "name": "Solo leveling",
-      "image": "/pics/solo.jpg",
+      "image": "/images/solo.jpg",
       "alt": "solo leveling"
     },
     {
       "id": 8,
       "name": "Demon slayer",
-      "image": "/pics/demon.jpg",
+      "image": "/images/demon.jpg",
       "alt": "demon slayer"
     },
     {
       "id": 9,
       "name": "Bleach",
-      "image": "/pics/bleach.jpg",
+      "image": "/images/bleach.jpg",
       "alt": "bleach"
     },
     {
       "id": 10,
       "name": "Spy family",
-      "image": "/pics/spy.jpg",
+      "image": "/images/spy.jpg",
       "alt": "spy family"
     }
   ],
@@ -65,61 +65,61 @@
     {
       "id": 1,
       "name": "Skip and loafer",
-      "image": "/pics/skipandloafer.jpeg",
+      "image": "/images/skipandloafer.jpeg",
       "alt": "skip and loafer"
     },
     {
       "id": 2,
       "name": "Your lie in april",
-      "image": "/pics/yourlieinapril.jpeg",
+      "image": "/images/yourlieinapril.jpeg",
       "alt": "your lie in april"
     },
     {
       "id": 3,
       "name": "Fruits basket",
-      "image": "/pics/fruitsbasket.jpeg",
+      "image": "/images/fruitsbasket.jpeg",
       "alt": "fruitsbasket"
     },
     {
       "id": 4,
       "name": "From me to you",
-      "image": "/pics/frommetoyou.jpg",
+      "image": "/images/frommetoyou.jpg",
       "alt": "from me to you"
     },
     {
       "id": 5,
       "name": "Masamune Kun's revenge",
-      "image": "/pics/masamune.jpg",
+      "image": "/images/masamune.jpg",
       "alt": "Masamune Kun's revenge"
     },
     {
       "id": 6,
       "name": "Himoutu Umaru chan",
-      "image": "/pics/omaru.jpg",
+      "image": "/images/omaru.jpg",
       "alt": "omaru"
     },
     {
       "id": 7,
       "name": "Horimiya",
-      "image": "/pics/horimiya.jpg",
+      "image": "/images/horimiya.jpg",
       "alt": "Horimiya"
     },
     {
       "id": 8,
       "name": "Nana",
-      "image": "/pics/nana.jpg",
+      "image": "/images/nana.jpg",
       "alt": "nana"
     },
     {
       "id": 9,
       "name": "Komi cant communicate",
-      "image": "/pics/komi.jpg",
+      "image": "/images/komi.jpg",
       "alt": "komi"
     },
     {
       "id": 10,
       "name": "My happy Marriage",
-      "image": "/pics/myhappymarriage.jpg",
+      "image": "/images/myhappymarriage.jpg",
       "alt": "my happy marriage"
     }
   ],
@@ -183,6 +183,56 @@
       "name": "Neon Genisis",
       "image": "/images/neongenisis.png",
       "alt": "Spy x Family"
+    }
+  ],
+  "comedy": [
+    {
+      "id": 1,
+      "name": "One Punch Man",
+      "image": "/images/onepunchman.jpg",
+      "alt": "One Punch Man"
+    },
+    {
+      "id": 2,
+      "name": "Gintama",
+      "image": "/images/gintama.jpg",
+      "alt": "Gintama"
+    },
+    {
+      "id": 3,
+      "name": "Konosuba",
+      "image": "/images/konosuba.jpg",
+      "alt": "Konosuba"
+    },
+    {
+      "id": 4,
+      "name": "The Devil is a Part-Timer",
+      "image": "/images/devilparttimer.jpg",
+      "alt": "The Devil is a Part-Timer"
+    },
+    {
+      "id": 5,
+      "name": "Saiki K",
+      "image": "/images/saikik.jpg",
+      "alt": "Saiki K"
+    },
+    {
+      "id": 6,
+      "name": "Spy x Family",
+      "image": "/images/spy.jpg",
+      "alt": "Spy x Family"
+    },
+    {
+      "id": 7,
+      "name": "Grand Blue",
+      "image": "/images/grandblue.jpg",
+      "alt": "Grand Blue"
+    },
+    {
+      "id": 8,
+      "name": "Nichijou",
+      "image": "/images/nichijou.jpg",
+      "alt": "Nichijou"
     }
   ]
 }

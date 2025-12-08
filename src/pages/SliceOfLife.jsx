@@ -2,13 +2,15 @@ import { useState, useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import AnimeCard from '../components/AnimeCard'
-import SearchFilter from '../components/SearchFilter'
+import SearchBar from '../components/SearchBar'
 import animeData from '../data/animeData.json'
 import genrePagesData from '../data/genrePagesData.json'
+import axios from 'axios'
 
 export default function SliceOfLife() {
-  const [allAnime] = useState(animeData.sliceOfLife)
-  const [filteredAnime, setFilteredAnime] = useState(animeData.sliceOfLife)
+  const [allAnime, setAllAnime] = useState(animeData.sliceOfLife)
+  const [filteredAnime, setFilteredAnime] = useState([])
+  const [loading, setLoading] = useState(true)
   const [currentBgIndex, setCurrentBgIndex] = useState(0)
   const genreData = genrePagesData.sliceOfLife
 
@@ -20,19 +22,41 @@ export default function SliceOfLife() {
     return () => clearInterval(interval)
   }, [genreData.backgroundImages.length])
 
+  useEffect(() => {
+    fetchAnime()
+  }, [])
+
+  const fetchAnime = async () => {
+    try {
+      const response = await axios.get('http://localhost:5000/api/anime?genre=slice-of-life&limit=100')
+      if (response.data.success && response.data.data.length > 0) {
+        const dbAnime = response.data.data.map(anime => ({
+          id: anime._id,
+          name: anime.title,
+          image: anime.image,
+          alt: anime.title
+        }))
+        const combined = [...dbAnime, ...animeData.sliceOfLife]
+        setAllAnime(combined)
+        setFilteredAnime(combined)
+      } else {
+        setAllAnime(animeData.sliceOfLife)
+        setFilteredAnime(animeData.sliceOfLife)
+      }
+    } catch (error) {
+      console.error('Error fetching anime:', error)
+      setAllAnime(animeData.sliceOfLife)
+      setFilteredAnime(animeData.sliceOfLife)
+    } finally {
+      setLoading(false)
+    }
+  }
+
   const handleSearch = (searchTerm) => {
     const filtered = allAnime.filter(anime =>
       anime.name.toLowerCase().includes(searchTerm.toLowerCase())
     )
     setFilteredAnime(filtered)
-  }
-
-  const handleFilter = (filterGenre) => {
-    if (filterGenre === 'all') {
-      setFilteredAnime(allAnime)
-    } else {
-      setFilteredAnime(allAnime)
-    }
   }
 
   const currentBgImage = genreData.backgroundImages[currentBgIndex]
@@ -46,7 +70,7 @@ export default function SliceOfLife() {
         className="w-full h-[650px] bg-cover bg-center transition-all duration-1000"
         style={{ backgroundImage: `url(${currentBgImage})` }}
       >
-        <img src="/pics/nav.jpg" alt="" className="hidden" />
+        <img src="/images/nav.jpg" alt="" className="hidden" />
       </div>
 
       {/* Mid part */}
@@ -57,23 +81,21 @@ export default function SliceOfLife() {
         <h2 className="text-2xl md:text-3xl font-bold">{genreData.title}</h2>
       </div>
 
-      {/* Search/Filter */}
+      {/* Search */}
       <div className="px-4 py-4" style={{ backgroundColor: genreData.backgroundColor }}>
-        <SearchFilter onSearch={handleSearch} onFilter={handleFilter} />
+        <SearchBar onSearch={handleSearch} />
       </div>
 
       {/* Card section */}
       <div 
-        className="flex flex-wrap gap-[30px] py-[110px] px-[110px]"
+        className="flex flex-wrap gap-[30px] py-[110px] px-[110px] justify-center"
         style={{ backgroundColor: genreData.cardSectionBg, rowGap: '100px' }}
       >
         {filteredAnime.length > 0 ? (
           filteredAnime.map((anime) => (
             <div key={anime.id} className="group">
               <AnimeCard
-                name={anime.name}
-                image={anime.image}
-                alt={anime.alt}
+                anime={anime}
                 variant="genre"
               />
             </div>

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
-import SearchFilter from '../components/SearchFilter'
+import SearchBar from '../components/SearchBar'
 import foodData from '../data/foodData.json'
 
 export default function Food() {
@@ -26,11 +26,6 @@ export default function Food() {
     setFilteredFoods(filtered)
   }
 
-  const handleFilter = (filterGenre) => {
-    // For food page, filter doesn't apply but we keep the function for consistency
-    setFilteredFoods(allFoods)
-  }
-
   const currentBgImage = pageData.backgroundImages[currentBgIndex]
 
   return (
@@ -42,7 +37,7 @@ export default function Food() {
         className="w-full h-[650px] bg-cover bg-center transition-all duration-1000"
         style={{ backgroundImage: `url(${currentBgImage})` }}
       >
-        <img src="/pics/nav.jpg" alt="" className="hidden" />
+        <img src="/images/nav.jpg" alt="" className="hidden" />
       </div>
 
       {/* Mid part */}
@@ -53,24 +48,24 @@ export default function Food() {
         <h2 className="text-2xl md:text-3xl font-bold">{pageData.title}</h2>
       </div>
 
-      {/* Search/Filter */}
+      {/* Search */}
       <div className="px-4 py-4" style={{ backgroundColor: pageData.backgroundColor }}>
-        <SearchFilter onSearch={handleSearch} onFilter={handleFilter} />
+        <SearchBar onSearch={handleSearch} />
       </div>
 
       {/* Card section */}
       <div 
-        className="flex flex-wrap gap-[30px] py-[110px] px-[110px]"
+        className="flex flex-wrap gap-[30px] py-[110px] px-[110px] justify-center"
         style={{ backgroundColor: pageData.cardSectionBg, rowGap: '100px' }}
       >
         {filteredFoods.length > 0 ? (
           filteredFoods.map((food) => (
             <div key={food.id} className="group">
-              <div className="bg-white rounded-[10px] shadow-[0_4px_6px_rgba(0,0,0,0.2)] flex h-[350px] relative flex-[1_1_200px] max-w-[300px] cursor-pointer">
+              <div className="bg-white rounded-[10px] shadow-[0_4px_6px_rgba(0,0,0,0.2)] w-[300px] h-[350px] relative cursor-pointer">
                 <img 
                   src={food.image} 
                   alt={food.name} 
-                  className="w-full h-full rounded-[10px] object-cover min-h-[250px]"
+                  className="w-full h-full rounded-[10px] object-cover"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-[rgba(0,0,0,0.8)] text-white p-[15px] text-center font-bold text-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 rounded-b-[10px]">
                   <div className="font-bold">{food.name}</div>
